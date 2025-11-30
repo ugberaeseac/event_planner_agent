@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Eko Convention Center",
+    "state": "Lagos",
+    "city": "Victoria Island",
+    "capacity": 5000,
+    "price": 2500000,
+    "rating": 4.7,
+    "categories": ["event center", "conference hall"],
+    "address": "1415 Adetokunbo Ademola St, Victoria Island, Lagos"
+  },
+  {
+    "name": "Civic Centre",
+    "state": "Lagos",
+    "city": "Victoria Island",
+    "capacity": 1500,
+    "price": 1200000,
+    "rating": 4.5,
+    "categories": ["event hall", "wedding venue"],
+    "address": "Ozumba Mbadiwe Ave, VI, Lagos"
+  },
+  {
+    "name": "Landmark Event Centre",
+    "state": "Lagos",
+    "city": "Oniru",
+    "capacity": 3000,
+    "price": 1800000,
+    "rating": 4.4,
+    "categories": ["event center", "exhibition hall"],
+    "address": "Water Corporation Dr, Oniru, Lagos"
+  },
+  {
+    "name": "Transcorp Hilton Ballroom",
+    "state": "Abuja",
+    "city": "Maitama",
+    "capacity": 2000,
+    "price": 2200000,
+    "rating": 4.8,
+    "categories": ["ballroom", "conference hall"],
+    "address": "1 Aguiyi Ironsi St, Maitama, Abuja"
+  },
+  {
+    "name": "Mousetrap Lounge",
+    "state": "Abuja",
+    "city": "Wuse 2",
+    "capacity": 300,
+    "price": 400000,
+    "rating": 4.1,
+    "categories": ["lounge", "party venue"],
+    "address": "Wuse 2, Abuja"
+  },
+  {
+    "name": "International Conference Centre",
+    "state": "Abuja",
+    "city": "Central Area",
+    "capacity": 5000,
+    "price": 2800000,
+    "rating": 4.6,
+    "categories": ["conference hall"],
+    "address": "Area 11, Garki, Abuja"
+  },
+  {
+    "name": "Port Harcourt Pleasure Park Hall",
+    "state": "Rivers",
+    "city": "Port Harcourt",
+    "capacity": 1200,
+    "price": 700000,
+    "rating": 4.3,
+    "categories": ["garden venue", "event hall"],
+    "address": "Port Harcourt Pleasure Park"
+  },
+  {
+    "name": "Aztech Arcum Event Centre",
+    "state": "Rivers",
+    "city": "Port Harcourt",
+    "capacity": 3000,
+    "price": 1500000,
+    "rating": 4.4,
+    "categories": ["event center"],
+    "address": "Stadium Rd, Port Harcourt"
+  },
+  {
+    "name": "Ibadan Civic Centre",
+    "state": "Oyo",
+    "city": "Ibadan",
+    "capacity": 1500,
+    "price": 600000,
+    "rating": 4.2,
+    "categories": ["event hall"],
+    "address": "The Polytechnic Rd, Ibadan"
+  },
+  {
+    "name": "Jogor Centre",
+    "state": "Oyo",
+    "city": "Ibadan",
+    "capacity": 2000,
+    "price": 800000,
+    "rating": 4.3,
+    "categories": ["event center"],
+    "address": "Liberty Stadium Rd, Ibadan"
+  },
+  {
+    "name": "Kano Government House Hall",
+    "state": "Kano",
+    "city": "Kano",
+    "capacity": 2500,
+    "price": 700000,
+    "rating": 4.0,
+    "categories": ["conference hall", "wedding venue"],
+    "address": "Government House, Kano"
+  },
+  {
+    "name": "Paradise Event Centre",
+    "state": "Kano",
+    "city": "Kano",
+    "capacity": 800,
+    "price": 300000,
+    "rating": 3.9,
+    "categories": ["event hall"],
+    "address": "Sabon Gari, Kano"
+  },
+  {
+    "name": "Kaduna International Trade Fair Pavilion",
+    "state": "Kaduna",
+    "city": "Kaduna",
+    "capacity": 4000,
+    "price": 900000,
+    "rating": 4.1,
+    "categories": ["open arena", "event center"],
+    "address": "Kaduna Trade Fair Complex"
+  },
+  {
+    "name": "Elite Event Centre",
+    "state": "Kaduna",
+    "city": "Barnawa",
+    "capacity": 1200,
+    "price": 350000,
+    "rating": 4.0,
+    "categories": ["event hall"],
+    "address": "Barnawa, Kaduna"
+  },
+  {
+    "name": "Oaklands Event Centre",
+    "state": "Enugu",
+    "city": "Enugu",
+    "capacity": 1500,
+    "price": 450000,
+    "rating": 4.4,
+    "categories": ["event center"],
+    "address": "Oaklands, Enugu"
+  },
+  {
+    "name": "De Dome Event Centre",
+    "state": "Enugu",
+    "city": "New Haven",
+    "capacity": 2500,
+    "price": 600000,
+    "rating": 4.3,
+    "categories": ["event hall"],
+    "address": "New Haven, Enugu"
+  },
+  {
+    "name": "PTI Conference Centre",
+    "state": "Delta",
+    "city": "Effurun",
+    "capacity": 2000,
+    "price": 650000,
+    "rating": 4.2,
+    "categories": ["conference hall"],
+    "address": "PTI Rd, Effurun"
+  },
+  {
+    "name": "Wellington Hotel Event Hall",
+    "state": "Delta",
+    "city": "Warri",
+    "capacity": 800,
+    "price": 250000,
+    "rating": 3.8,
+    "categories": ["event hall"],
+    "address": "Warri, Delta State"
+  },
+  {
+    "name": "Edo Heritage Centre",
+    "state": "Edo",
+    "city": "Benin City",
+    "capacity": 1200,
+    "price": 400000,
+    "rating": 4.1,
+    "categories": ["event hall"],
+    "address": "GRA, Benin City"
+  },
+  {
+    "name": "June 12 Cultural Centre",
+    "state": "Ogun",
+    "city": "Abeokuta",
+    "capacity": 2000,
+    "price": 500000,
+    "rating": 4.2,
+    "categories": ["cultural hall", "event center"],
+    "address": "Abeokuta, Ogun State"
+  }
+]
